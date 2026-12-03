@@ -83,14 +83,16 @@ This repository contains my solutions to Codeforces & LeetCode problems as part 
 | Binary Search | Java |
 | Largest in Array | Java |
 | Find Missing Number | Java |
+| Upper Bound | Java |
+| Lower Bound | Java |
 
 ---
 
 ## 📊 Progress
 
-- 🟨 LeetCode: 42
+- 🟨 LeetCode: 43
 - 🟦 Codeforces: 8
-- 🟩 Practice: 7
+- 🟩 Practice: 9
 - Revisit (560, Leetcode)
 
 Continuously solving problems to improve my DSA, problem-solving, and competitive programming skills.
