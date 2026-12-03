@@ -48,7 +48,7 @@ This repository contains my solutions to Codeforces & LeetCode problems as part 
 | 88. Merge Sorted Arrays | Java |
 | 704. Binary Search | Java |
 | 448. Find All Numbers Disappeared in an Array | Java |
-
+| 35. Search Insert Position | Java |
 
 
 
@@ -90,7 +90,7 @@ This repository contains my solutions to Codeforces & LeetCode problems as part 
 
 ## 📊 Progress
 
-- 🟨 LeetCode: 43
+- 🟨 LeetCode: 44
 - 🟦 Codeforces: 8
 - 🟩 Practice: 9
 - Revisit (560, Leetcode)
