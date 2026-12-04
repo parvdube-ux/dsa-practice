@@ -49,6 +49,7 @@ This repository contains my solutions to Codeforces & LeetCode problems as part 
 | 704. Binary Search | Java |
 | 448. Find All Numbers Disappeared in an Array | Java |
 | 35. Search Insert Position | Java |
+| 34. Find First and Last Position of Element in Sorted Array | Java |
 
 
 
@@ -90,7 +91,7 @@ This repository contains my solutions to Codeforces & LeetCode problems as part 
 
 ## 📊 Progress
 
-- 🟨 LeetCode: 44
+- 🟨 LeetCode: 45
 - 🟦 Codeforces: 8
 - 🟩 Practice: 9
 - Revisit (560, Leetcode)
