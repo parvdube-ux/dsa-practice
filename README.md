@@ -50,6 +50,7 @@ This repository contains my solutions to Codeforces & LeetCode problems as part 
 | 448. Find All Numbers Disappeared in an Array | Java |
 | 35. Search Insert Position | Java |
 | 34. Find First and Last Position of Element in Sorted Array | Java |
+| 33. Search in Rotated Sorted Array | Java |
 
 
 
@@ -91,7 +92,7 @@ This repository contains my solutions to Codeforces & LeetCode problems as part 
 
 ## 📊 Progress
 
-- 🟨 LeetCode: 45
+- 🟨 LeetCode: 46
 - 🟦 Codeforces: 8
 - 🟩 Practice: 9
 - Revisit (560, Leetcode)
