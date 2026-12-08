@@ -52,7 +52,7 @@ This repository contains my solutions to Codeforces & LeetCode problems as part 
 | 34. Find First and Last Position of Element in Sorted Array | Java |
 | 33. Search in Rotated Sorted Array | Java |
 | 81. Search in Rotated Sorted Array 2 | Java |
-| 153. Find Minimum in Rotated Sorted Array | Java |.
+| 153. Find Minimum in Rotated Sorted Array | Java |
 
 
 
