@@ -53,6 +53,8 @@ This repository contains my solutions to Codeforces & LeetCode problems as part 
 | 33. Search in Rotated Sorted Array | Java |
 | 81. Search in Rotated Sorted Array 2 | Java |
 | 153. Find Minimum in Rotated Sorted Array | Java |
+| 69. Sqrt(x) | Java |
+| 540. Single Element in a Sorted Array | Java |
 
 
 
@@ -93,7 +95,7 @@ This repository contains my solutions to Codeforces & LeetCode problems as part 
 
 ## 📊 Progress
 
-- 🟨 LeetCode: 48
+- 🟨 LeetCode: 50
 - 🟦 Codeforces: 8
 - 🟩 Practice: 9
 - Revisit (560, Leetcode)
