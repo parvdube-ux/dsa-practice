@@ -55,6 +55,7 @@ This repository contains my solutions to Codeforces & LeetCode problems as part 
 | 153. Find Minimum in Rotated Sorted Array | Java |
 | 69. Sqrt(x) | Java |
 | 540. Single Element in a Sorted Array | Java |
+| 162. Find Peak Element | Java |
 
 
 
@@ -95,7 +96,7 @@ This repository contains my solutions to Codeforces & LeetCode problems as part 
 
 ## 📊 Progress
 
-- 🟨 LeetCode: 50
+- 🟨 LeetCode: 51
 - 🟦 Codeforces: 8
 - 🟩 Practice: 9
 - Revisit (560, Leetcode)
